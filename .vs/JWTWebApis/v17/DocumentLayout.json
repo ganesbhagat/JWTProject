@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ganes\\OneDrive\\Desktop\\CorePractice\\JWTWebApis\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F6A266C8-5945-438D-94E3-A928C4A776A1}|JWTWebApis.csproj|c:\\users\\ganes\\onedrive\\desktop\\corepractice\\jwtwebapis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6A266C8-5945-438D-94E3-A928C4A776A1}|JWTWebApis.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6A266C8-5945-438D-94E3-A928C4A776A1}|JWTWebApis.csproj|c:\\users\\ganes\\onedrive\\desktop\\corepractice\\jwtwebapis\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F6A266C8-5945-438D-94E3-A928C4A776A1}|JWTWebApis.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6A266C8-5945-438D-94E3-A928C4A776A1}|JWTWebApis.csproj|c:\\users\\ganes\\onedrive\\desktop\\corepractice\\jwtwebapis\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6A266C8-5945-438D-94E3-A928C4A776A1}|JWTWebApis.csproj|solutionrelative:controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6A266C8-5945-438D-94E3-A928C4A776A1}|JWTWebApis.csproj|c:\\users\\ganes\\onedrive\\desktop\\corepractice\\jwtwebapis\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6A266C8-5945-438D-94E3-A928C4A776A1}|JWTWebApis.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6A266C8-5945-438D-94E3-A928C4A776A1}|JWTWebApis.csproj|c:\\users\\ganes\\onedrive\\desktop\\corepractice\\jwtwebapis\\models\\tblproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6A266C8-5945-438D-94E3-A928C4A776A1}|JWTWebApis.csproj|solutionrelative:models\\tblproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6A266C8-5945-438D-94E3-A928C4A776A1}|JWTWebApis.csproj|c:\\users\\ganes\\onedrive\\desktop\\corepractice\\jwtwebapis\\models\\jwttokendbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6A266C8-5945-438D-94E3-A928C4A776A1}|JWTWebApis.csproj|solutionrelative:models\\jwttokendbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6A266C8-5945-438D-94E3-A928C4A776A1}|JWTWebApis.csproj|c:\\users\\ganes\\onedrive\\desktop\\corepractice\\jwtwebapis\\jwtwebapis.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{F6A266C8-5945-438D-94E3-A928C4A776A1}|JWTWebApis.csproj|solutionrelative:jwtwebapis.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6A266C8-5945-438D-94E3-A928C4A776A1}|JWTWebApis.csproj|c:\\users\\ganes\\onedrive\\desktop\\corepractice\\jwtwebapis\\services\\iproductservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6A266C8-5945-438D-94E3-A928C4A776A1}|JWTWebApis.csproj|solutionrelative:services\\iproductservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6A266C8-5945-438D-94E3-A928C4A776A1}|JWTWebApis.csproj|c:\\users\\ganes\\onedrive\\desktop\\corepractice\\jwtwebapis\\services\\productservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6A266C8-5945-438D-94E3-A928C4A776A1}|JWTWebApis.csproj|solutionrelative:services\\productservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\ganes\\OneDrive\\Desktop\\CorePractice\\JWTWebApis\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\ganes\\OneDrive\\Desktop\\CorePractice\\JWTWebApis\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAgwB0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T10:18:56.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "JWTWebApis.http",
+              "DocumentMoniker": "C:\\Users\\ganes\\OneDrive\\Desktop\\CorePractice\\JWTWebApis\\JWTWebApis.http",
+              "RelativeDocumentMoniker": "JWTWebApis.http",
+              "ToolTip": "C:\\Users\\ganes\\OneDrive\\Desktop\\CorePractice\\JWTWebApis\\JWTWebApis.http",
+              "RelativeToolTip": "JWTWebApis.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-04-25T09:52:20.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Tblproduct.cs",
+              "DocumentMoniker": "C:\\Users\\ganes\\OneDrive\\Desktop\\CorePractice\\JWTWebApis\\Models\\Tblproduct.cs",
+              "RelativeDocumentMoniker": "Models\\Tblproduct.cs",
+              "ToolTip": "C:\\Users\\ganes\\OneDrive\\Desktop\\CorePractice\\JWTWebApis\\Models\\Tblproduct.cs",
+              "RelativeToolTip": "Models\\Tblproduct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T09:47:19.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\ganes\\OneDrive\\Desktop\\CorePractice\\JWTWebApis\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\ganes\\OneDrive\\Desktop\\CorePractice\\JWTWebApis\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T09:59:24.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ganes\\OneDrive\\Desktop\\CorePractice\\JWTWebApis\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ganes\\OneDrive\\Desktop\\CorePractice\\JWTWebApis\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T04:56:04.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ganes\\OneDrive\\Desktop\\CorePractice\\JWTWebApis\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\ganes\\OneDrive\\Desktop\\CorePractice\\JWTWebApis\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-04-25T04:56:01.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductServices.cs",
+              "DocumentMoniker": "C:\\Users\\ganes\\OneDrive\\Desktop\\CorePractice\\JWTWebApis\\Services\\ProductServices.cs",
+              "RelativeDocumentMoniker": "Services\\ProductServices.cs",
+              "ToolTip": "C:\\Users\\ganes\\OneDrive\\Desktop\\CorePractice\\JWTWebApis\\Services\\ProductServices.cs",
+              "RelativeToolTip": "Services\\ProductServices.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwCoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T04:48:26.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IProductServices.cs",
+              "DocumentMoniker": "C:\\Users\\ganes\\OneDrive\\Desktop\\CorePractice\\JWTWebApis\\Services\\IProductServices.cs",
+              "RelativeDocumentMoniker": "Services\\IProductServices.cs",
+              "ToolTip": "C:\\Users\\ganes\\OneDrive\\Desktop\\CorePractice\\JWTWebApis\\Services\\IProductServices.cs",
+              "RelativeToolTip": "Services\\IProductServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T04:48:05.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JwttokenDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ganes\\OneDrive\\Desktop\\CorePractice\\JWTWebApis\\Models\\JwttokenDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\JwttokenDbContext.cs",
+              "ToolTip": "C:\\Users\\ganes\\OneDrive\\Desktop\\CorePractice\\JWTWebApis\\Models\\JwttokenDbContext.cs",
+              "RelativeToolTip": "Models\\JwttokenDbContext.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBYAAAB7AQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T04:46:44.624Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

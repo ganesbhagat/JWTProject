@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "KxVozCTPFSL4kmF2ZO5nNuf8thDMED+FN1RZ16gVOCI=",
+  "Source": "JWTWebApis",
+  "BasePath": "_content/JWTWebApis",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
